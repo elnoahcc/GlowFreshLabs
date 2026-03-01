@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GlowFresh — Aplikasi kesehatan pintar untuk gaya hidup sehat dan bahagia. Pantau nutrisi, olahraga, tidur, dan kesehatan mentalmu dalam satu aplikasi.">
+    <meta name="keywords" content="GlowFresh, kesehatan, health app, wellness, gaya hidup sehat, fitness, nutrisi, tidur">
+    <meta name="author" content="GlowFresh Labs">
+    <meta property="og:title" content="GlowFresh — Your Wellness Companion">
+    <meta property="og:description" content="Mulai perjalanan hidup sehatmu bersama GlowFresh. Download sekarang!">
+    <meta property="og:type" content="website">
+    <title>GlowFresh — Your Wellness Companion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo" id="nav-logo">
+                <div class="logo-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <circle cx="16" cy="16" r="14" fill="#A8D5BA"/>
+                        <path d="M16 8C16 8 20 12 20 16C20 20 16 24 16 24C16 24 12 20 12 16C12 12 16 8 16 8Z" fill="#fff" opacity="0.9"/>
+                        <circle cx="16" cy="16" r="3" fill="#7BC4A0"/>
+                    </svg>
+                </div>
+                <span>GlowFresh</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#features" class="nav-link">Fitur</a></li>
+                <li><a href="#how-it-works" class="nav-link">Cara Kerja</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimoni</a></li>
+                <li><a href="#stats" class="nav-link">Impact</a></li>
+                <li><a href="#download" class="nav-btn" id="nav-cta-btn">Download Gratis</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge animate-on-scroll">
+                    <span class="badge-dot"></span>
+                    <span>🌿 #1 Wellness App di Indonesia</span>
+                </div>
+                <h1 class="hero-title animate-on-scroll">
+                    Mulai Hidup <span class="text-highlight">Sehat</span> & <span class="text-highlight-alt">Bahagia</span> Hari Ini
+                </h1>
+                <p class="hero-subtitle animate-on-scroll">
+                    GlowFresh membantu kamu menjaga kesehatan fisik dan mental dengan cara yang mudah, menyenangkan, dan personal. Semua dalam satu aplikasi.
+                </p>
+                <div class="hero-cta animate-on-scroll">
+                    <a href="#download" class="btn btn-primary" id="hero-download-btn">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 3V13M10 13L6 9M10 13L14 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M3 15V16C3 16.5523 3.44772 17 4 17H16C16.5523 17 17 16.5523 17 16V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Download Gratis
+                    </a>
+                    <a href="#how-it-works" class="btn btn-secondary" id="hero-learn-btn">
+                        Pelajari Lebih Lanjut
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="hero-social-proof animate-on-scroll">
+                    <div class="avatar-stack">
+                        <div class="avatar" style="background-color: #A8D5BA;">A</div>
+                        <div class="avatar" style="background-color: #C3AED6;">R</div>
+                        <div class="avatar" style="background-color: #FFD4B8;">S</div>
+                        <div class="avatar" style="background-color: #B8D4F0;">D</div>
+                        <div class="avatar avatar-more">+5K</div>
+                    </div>
+                    <div class="social-proof-text">
+                        <div class="stars">★★★★★</div>
+                        <span>Dipercaya <strong>50,000+</strong> pengguna aktif</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual animate-on-scroll">
+                <div class="phone-mockup">
+                    <div class="phone-frame">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <div class="app-header">
+                                <span class="app-greeting">Hai, Dimas! 👋</span>
+                                <span class="app-date">14 Feb 2026</span>
+                            </div>
+                            <div class="app-score-card">
+                                <div class="score-ring">
+                                    <svg viewBox="0 0 80 80">
+                                        <circle cx="40" cy="40" r="35" fill="none" stroke="#E8F5EC" stroke-width="6"/>
+                                        <circle cx="40" cy="40" r="35" fill="none" stroke="#A8D5BA" stroke-width="6" stroke-dasharray="183" stroke-dashoffset="37" stroke-linecap="round" class="score-progress"/>
+                                    </svg>
+                                    <span class="score-number">82</span>
+                                </div>
+                                <div class="score-label">Health Score</div>
+                            </div>
+                            <div class="app-stats-row">
+                                <div class="app-stat">
+                                    <div class="stat-icon" style="background-color: #E8F5EC;">🏃</div>
+                                    <div class="stat-info">
+                                        <span class="stat-value">8,432</span>
+                                        <span class="stat-label">Langkah</span>
+                                    </div>
+                                </div>
+                                <div class="app-stat">
+                                    <div class="stat-icon" style="background-color: #F0E8F5;">😴</div>
+                                    <div class="stat-info">
+                                        <span class="stat-value">7.5h</span>
+                                        <span class="stat-label">Tidur</span>
+                                    </div>
+                                </div>
+                                <div class="app-stat">
+                                    <div class="stat-icon" style="background-color: #FFF0E5;">💧</div>
+                                    <div class="stat-info">
+                                        <span class="stat-value">2.1L</span>
+                                        <span class="stat-label">Air</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="app-activity-card">
+                                <span class="activity-title">Aktivitas Hari Ini</span>
+                                <div class="activity-bars">
+                                    <div class="activity-bar" style="height: 40%;"></div>
+                                    <div class="activity-bar" style="height: 65%;"></div>
+                                    <div class="activity-bar" style="height: 50%;"></div>
+                                    <div class="activity-bar active" style="height: 85%;"></div>
+                                    <div class="activity-bar" style="height: 70%;"></div>
+                                    <div class="activity-bar" style="height: 30%;"></div>
+                                    <div class="activity-bar" style="height: 55%;"></div>
+                                </div>
+                                <div class="activity-days">
+                                    <span>S</span><span>S</span><span>R</span><span>K</span><span>J</span><span>S</span><span>M</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="phone-glow"></div>
+                </div>
+                <div class="floating-card card-1">
+                    <span class="floating-icon">🎯</span>
+                    <span class="floating-text">Goal tercapai!</span>
+                </div>
+                <div class="floating-card card-2">
+                    <span class="floating-icon">💪</span>
+                    <span class="floating-text">+15% minggu ini</span>
+                </div>
+                <div class="floating-card card-3">
+                    <span class="floating-icon">🧘</span>
+                    <span class="floating-text">Meditasi 10 min</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-shape shape-1"></div>
+        <div class="hero-bg-shape shape-2"></div>
+        <div class="hero-bg-shape shape-3"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Fitur Unggulan</span>
+                <h2 class="section-title">Semua yang Kamu Butuhkan<br>dalam Satu Aplikasi</h2>
+                <p class="section-desc">Dirancang khusus untuk mendukung gaya hidup sehat generasi muda Indonesia</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll" id="feature-nutrition">
+                    <div class="feature-icon-wrap" style="background-color: #E8F5EC;">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 4C12 4 8 7 8 12C8 18 16 28 16 28C16 28 24 18 24 12C24 7 20 4 16 4Z" fill="#A8D5BA"/>
+                            <circle cx="16" cy="12" r="4" fill="#fff"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Nutrisi Pintar</h3>
+                    <p class="feature-desc">Pantau asupan kalori dan nutrisimu dengan AI. Cukup foto makananmu, GlowFresh yang hitung.</p>
+                    <div class="feature-tag-list">
+                        <span class="feature-tag">AI-Powered</span>
+                        <span class="feature-tag">Food Scanner</span>
+                    </div>
+                </div>
+                <div class="feature-card animate-on-scroll" id="feature-fitness">
+                    <div class="feature-icon-wrap" style="background-color: #F0E8F5;">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect x="6" y="14" width="20" height="4" rx="2" fill="#C3AED6"/>
+                            <rect x="4" y="11" width="4" height="10" rx="2" fill="#C3AED6"/>
+                            <rect x="24" y="11" width="4" height="10" rx="2" fill="#C3AED6"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Workout Personal</h3>
+                    <p class="feature-desc">Program latihan yang disesuaikan dengan level dan tujuanmu. Dari yoga sampai HIIT.</p>
+                    <div class="feature-tag-list">
+                        <span class="feature-tag">Personalized</span>
+                        <span class="feature-tag">100+ Workout</span>
+                    </div>
+                </div>
+                <div class="feature-card animate-on-scroll" id="feature-sleep">
+                    <div class="feature-icon-wrap" style="background-color: #E8ECF5;">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M24 18C24 22.4183 20.4183 26 16 26C11.5817 26 8 22.4183 8 18C8 13.5817 11.5817 10 16 10C14 10 12 12 12 14C12 16 14 18 16 18C18 18 20 16 20 14C20 12 18 10 16 10C20.4183 10 24 13.5817 24 18Z" fill="#B8D4F0"/>
+                            <circle cx="22" cy="8" r="1.5" fill="#B8D4F0"/>
+                            <circle cx="25" cy="11" r="1" fill="#B8D4F0"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Sleep Tracker</h3>
+                    <p class="feature-desc">Analisa kualitas tidurmu dan dapatkan tips untuk tidur lebih nyenyak setiap malam.</p>
+                    <div class="feature-tag-list">
+                        <span class="feature-tag">Smart Alarm</span>
+                        <span class="feature-tag">Sleep Score</span>
+                    </div>
+                </div>
+                <div class="feature-card animate-on-scroll" id="feature-mental">
+                    <div class="feature-icon-wrap" style="background-color: #FFF0E5;">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 6C10 6 6 10 6 16C6 22 10 26 16 26C22 26 26 22 26 16C26 10 22 6 16 6Z" fill="#FFD4B8"/>
+                            <path d="M12 18C13 20 14.5 21 16 21C17.5 21 19 20 20 18" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="12" cy="14" r="1.5" fill="#fff"/>
+                            <circle cx="20" cy="14" r="1.5" fill="#fff"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Mental Wellness</h3>
+                    <p class="feature-desc">Meditasi, jurnal mood, dan breathing exercise untuk menjaga kesehatan mentalmu.</p>
+                    <div class="feature-tag-list">
+                        <span class="feature-tag">Meditation</span>
+                        <span class="feature-tag">Mood Journal</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Cara Kerja</span>
+                <h2 class="section-title">Mulai dalam 3 Langkah Mudah</h2>
+                <p class="section-desc">Tanpa ribet, tanpa bingung. Setup cuma butuh 2 menit!</p>
+            </div>
+            <div class="steps-container">
+                <div class="step-card animate-on-scroll" id="step-1">
+                    <div class="step-number">01</div>
+                    <div class="step-visual">
+                        <div class="step-icon-circle" style="background-color: #E8F5EC;">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path d="M32 12H16C14.8954 12 14 12.8954 14 14V34C14 35.1046 14.8954 36 16 36H32C33.1046 36 34 35.1046 34 34V14C34 12.8954 33.1046 12 32 12Z" stroke="#7BC4A0" stroke-width="2.5"/>
+                                <path d="M20 8V12" stroke="#7BC4A0" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M28 8V12" stroke="#7BC4A0" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M20 24L23 27L28 21" stroke="#7BC4A0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="step-title">Download & Daftar</h3>
+                    <p class="step-desc">Download GlowFresh gratis di App Store atau Google Play. Buat akun hanya dalam 30 detik.</p>
+                </div>
+                <div class="step-connector animate-on-scroll">
+                    <svg width="80" height="24" viewBox="0 0 80 24" fill="none">
+                        <path d="M0 12H70" stroke="#D1E8D9" stroke-width="2" stroke-dasharray="6 4"/>
+                        <path d="M65 6L75 12L65 18" stroke="#A8D5BA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="step-card animate-on-scroll" id="step-2">
+                    <div class="step-number">02</div>
+                    <div class="step-visual">
+                        <div class="step-icon-circle" style="background-color: #F0E8F5;">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <circle cx="24" cy="20" r="8" stroke="#B396CC" stroke-width="2.5"/>
+                                <path d="M14 36C14 30.4772 18.4772 26 24 26C29.5228 26 34 30.4772 34 36" stroke="#B396CC" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M32 14L36 10" stroke="#B396CC" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M36 10H33" stroke="#B396CC" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M36 10V13" stroke="#B396CC" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="step-title">Personalisasi</h3>
+                    <p class="step-desc">Jawab beberapa pertanyaan singkat supaya AI kami bisa memahami kebutuhan kesehatanmu.</p>
+                </div>
+                <div class="step-connector animate-on-scroll">
+                    <svg width="80" height="24" viewBox="0 0 80 24" fill="none">
+                        <path d="M0 12H70" stroke="#D1E8D9" stroke-width="2" stroke-dasharray="6 4"/>
+                        <path d="M65 6L75 12L65 18" stroke="#A8D5BA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="step-card animate-on-scroll" id="step-3">
+                    <div class="step-number">03</div>
+                    <div class="step-visual">
+                        <div class="step-icon-circle" style="background-color: #FFF0E5;">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path d="M24 14L26.5 19.5L32 20.5L28 24.5L29 30L24 27L19 30L20 24.5L16 20.5L21.5 19.5L24 14Z" stroke="#E8A87C" stroke-width="2.5" stroke-linejoin="round"/>
+                                <path d="M12 36L14 32" stroke="#E8A87C" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M36 36L34 32" stroke="#E8A87C" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M24 34V38" stroke="#E8A87C" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="step-title">Jadi Versi Terbaikmu!</h3>
+                    <p class="step-desc">Ikuti rekomendasi harian, track progressmu, dan rasakan perubahannya dalam 7 hari!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Testimoni</span>
+                <h2 class="section-title">Mereka yang Sudah Merasakan<br>Manfaat GlowFresh</h2>
+                <p class="section-desc">Lebih dari 50,000 pengguna sudah memulai perjalanan sehat mereka</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll" id="testimonial-1">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"GlowFresh bener-bener ngubah kebiasaan aku! Dulu males banget tracking makanan, tapi fitur foto makanannya gampang banget. Turun 5kg dalam 2 bulan!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background-color: #A8D5BA;">
+                            <span>RA</span>
+                        </div>
+                        <div class="author-info">
+                            <span class="author-name">Rina Amelia</span>
+                            <span class="author-role">UI Designer, 26 tahun</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card featured animate-on-scroll" id="testimonial-2">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Sebagai orang yang kerja dari pagi sampai malam, GlowFresh jadi reminder terbaik buat jaga kesehatan. Sleep tracker-nya akurat banget, sekarang tidurku jauh lebih berkualitas."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background-color: #C3AED6;">
+                            <span>BF</span>
+                        </div>
+                        <div class="author-info">
+                            <span class="author-name">Bayu Firmansyah</span>
+                            <span class="author-role">Software Engineer, 29 tahun</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll" id="testimonial-3">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Fitur meditasi & mood journal-nya top banget! Aku jadi lebih aware sama kesehatan mental aku. App-nya juga cantik dan enak dipakai, nggak bikin overwhelm."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background-color: #FFD4B8;">
+                            <span>NP</span>
+                        </div>
+                        <div class="author-info">
+                            <span class="author-name">Nadia Putri</span>
+                            <span class="author-role">Content Creator, 24 tahun</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card animate-on-scroll" id="stat-users">
+                    <div class="stat-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="16" r="7" fill="#A8D5BA"/>
+                            <path d="M8 34C8 27.3726 13.3726 22 20 22C26.6274 22 32 27.3726 32 34" stroke="#A8D5BA" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="stat-card-number" data-target="50000">0</span>
+                    <span class="stat-card-suffix">+</span>
+                    <span class="stat-card-label">Pengguna Aktif</span>
+                </div>
+                <div class="stat-card animate-on-scroll" id="stat-rating">
+                    <div class="stat-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 6L24 14.5L33 16L27 22L28.5 31L20 26.5L11.5 31L13 22L7 16L16 14.5L20 6Z" fill="#FFD4B8"/>
+                        </svg>
+                    </div>
+                    <span class="stat-card-number" data-target="4.9">0</span>
+                    <span class="stat-card-suffix">★</span>
+                    <span class="stat-card-label">Rating App Store</span>
+                </div>
+                <div class="stat-card animate-on-scroll" id="stat-countries">
+                    <div class="stat-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="14" stroke="#C3AED6" stroke-width="3"/>
+                            <ellipse cx="20" cy="20" rx="7" ry="14" stroke="#C3AED6" stroke-width="3"/>
+                            <path d="M6 20H34" stroke="#C3AED6" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <span class="stat-card-number" data-target="5">0</span>
+                    <span class="stat-card-suffix"> Negara</span>
+                    <span class="stat-card-label">Tersedia di Asia Tenggara</span>
+                </div>
+                <div class="stat-card animate-on-scroll" id="stat-streak">
+                    <div class="stat-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 6L23 16H33L25 22L28 32L20 26L12 32L15 22L7 16H17L20 6Z" fill="#B8D4F0"/>
+                        </svg>
+                    </div>
+                    <span class="stat-card-number" data-target="1200000">0</span>
+                    <span class="stat-card-suffix">+</span>
+                    <span class="stat-card-label">Goals Tercapai</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download CTA Section -->
+    <section class="download-cta" id="download">
+        <div class="container">
+            <div class="cta-card animate-on-scroll">
+                <div class="cta-content">
+                    <h2 class="cta-title">Siap Jadi Versi Terbaikmu?</h2>
+                    <p class="cta-subtitle">Download GlowFresh sekarang — 100% gratis. Mulai perjalanan hidup sehatmu hari ini dan rasakan perubahannya dalam 7 hari!</p>
+                    <div class="cta-buttons">
+                        <a href="#" class="store-btn" id="appstore-btn">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                <path d="M21.5 14C21.5 9.5 18 7.5 18 7.5C18 7.5 18.5 5 17 4C15.5 3 14 4.5 14 4.5C14 4.5 12.5 3 11 4C9.5 5 10 7.5 10 7.5C10 7.5 6.5 9.5 6.5 14C6.5 18.5 10 22 14 24C18 22 21.5 18.5 21.5 14Z" fill="currentColor"/>
+                            </svg>
+                            <div class="store-info">
+                                <span class="store-label">Download di</span>
+                                <span class="store-name">App Store</span>
+                            </div>
+                        </a>
+                        <a href="#" class="store-btn" id="playstore-btn">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                <path d="M6 4L18 14L6 24V4Z" fill="currentColor"/>
+                                <path d="M18 14L22 14" stroke="currentColor" stroke-width="2"/>
+                                <path d="M6 4L20 12" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M6 24L20 16" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                            <div class="store-info">
+                                <span class="store-label">Download di</span>
+                                <span class="store-name">Google Play</span>
+                            </div>
+                        </a>
+                    </div>
+                    <p class="cta-note">Tersedia untuk iOS 15+ dan Android 10+. Tanpa iklan, tanpa spam.</p>
+                </div>
+                <div class="cta-visual">
+                    <div class="cta-phone">
+                        <div class="cta-phone-frame">
+                            <div class="cta-phone-notch"></div>
+                            <div class="cta-phone-screen">
+                                <div class="cta-app-content">
+                                    <div class="cta-confetti">🎉</div>
+                                    <div class="cta-welcome-msg">Selamat Datang!</div>
+                                    <div class="cta-check-circle">
+                                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                            <circle cx="24" cy="24" r="20" fill="#A8D5BA"/>
+                                            <path d="M16 24L22 30L32 18" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                    <div class="cta-setup-text">Akun berhasil dibuat</div>
+                                    <div class="cta-progress-bar">
+                                        <div class="cta-progress-fill"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <div class="logo-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <circle cx="16" cy="16" r="14" fill="#A8D5BA"/>
+                                <path d="M16 8C16 8 20 12 20 16C20 20 16 24 16 24C16 24 12 20 12 16C12 12 16 8 16 8Z" fill="#fff" opacity="0.9"/>
+                                <circle cx="16" cy="16" r="3" fill="#7BC4A0"/>
+                            </svg>
+                        </div>
+                        <span>GlowFresh</span>
+                    </a>
+                    <p class="footer-desc">Teman setia perjalanan hidup sehatmu. Dibuat oleh GlowFresh Labs di Indonesia.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Instagram" id="social-instagram">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <rect x="2" y="2" width="16" height="16" rx="4" stroke="currentColor" stroke-width="1.5"/>
+                                <circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5"/>
+                                <circle cx="15" cy="5" r="1" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter" id="social-twitter">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M18 5C17.3 5.3 16.5 5.5 15.7 5.6C16.5 5.1 17.1 4.3 17.4 3.4C16.6 3.9 15.8 4.2 14.9 4.4C14.2 3.6 13.1 3.1 12 3.1C9.8 3.1 8 4.9 8 7.1C8 7.4 8 7.7 8.1 8C5.2 7.8 2.7 6.3 1.1 4C0.8 4.6 0.6 5.2 0.6 5.9C0.6 7.3 1.3 8.5 2.4 9.2C1.8 9.2 1.2 9 0.7 8.7C0.7 10.7 2.1 12.3 3.9 12.7C3.6 12.8 3.2 12.8 2.8 12.8C2.5 12.8 2.3 12.8 2 12.7C2.5 14.4 4.1 15.6 5.9 15.6C4.4 16.8 2.6 17.5 0.6 17.5C0.3 17.5 0 17.5 0 17.5C1.8 18.8 4 19.5 6.4 19.5C12 19.5 15.3 13 15.3 7.5V7C16 6.5 16.6 5.8 17.1 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="TikTok" id="social-tiktok">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 2V14C10 15.6569 8.65685 17 7 17C5.34315 17 4 15.6569 4 14C4 12.3431 5.34315 11 7 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                <path d="M10 2C10 2 10 5 14 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube" id="social-youtube">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <rect x="2" y="4" width="16" height="12" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M8 7.5V12.5L13 10L8 7.5Z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Produk</h4>
+                    <ul class="footer-list">
+                        <li><a href="#">Fitur</a></li>
+                        <li><a href="#">Harga</a></li>
+                        <li><a href="#">GlowFresh Pro</a></li>
+                        <li><a href="#">Download</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Perusahaan</h4>
+                    <ul class="footer-list">
+                        <li><a href="#">Tentang Kami</a></li>
+                        <li><a href="#">Karir</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press Kit</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Bantuan</h4>
+                    <ul class="footer-list">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Hubungi Kami</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GlowFresh Labs. All rights reserved.</p>
+                <p>Made with 🌱 in Jakarta, Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
